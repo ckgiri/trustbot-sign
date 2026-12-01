@@ -1,0 +1,71 @@
+{
+  "name": "@trustbot/sign",
+  "version": "1.0.0",
+  "description": "Prove your bot or AI agent is really yours: sign its HTTP requests with Web Bot Auth (HTTP Message Signatures, RFC 9421, Ed25519) and serve its key directory. Signed fetch in one line. Zero dependencies.",
+  "keywords": [
+    "web-bot-auth",
+    "http-message-signatures",
+    "rfc9421",
+    "ed25519",
+    "signature",
+    "ai-agent",
+    "crawler",
+    "bot",
+    "fetch",
+    "signature-agent",
+    "key-directory",
+    "jwks",
+    "trustbot"
+  ],
+  "license": "MIT",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "homepage": "https://github.com/ckgiri/trustbot-sign",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/trustbot-sign.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckgiri/trustbot-sign/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "trustbot-sign": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "tsup --silent && vitest run",
+    "typecheck": "tsc -p .",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "trustbot": "^1.1.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
