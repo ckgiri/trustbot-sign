@@ -1,6 +1,11 @@
-# @trustbot/sign
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/trustbot-sign/main/docs/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/ckgiri/trustbot-sign/main/docs/logo.svg" alt="@trustbot/sign" width="480">
+  </picture>
+</h1>
 
-<p>
+<p align="center">
   <a href="https://www.npmjs.com/package/@trustbot/sign"><img src="https://img.shields.io/npm/v/@trustbot/sign" alt="npm version"></a>
   <a href="https://bundlephobia.com/package/@trustbot/sign"><img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="zero dependencies"></a>
   <a href="https://github.com/ckgiri/trustbot-sign/actions/workflows/ci.yml"><img src="https://github.com/ckgiri/trustbot-sign/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -8,6 +13,10 @@
 </p>
 
 **Prove your bot is really yours.** Sign your crawler's or AI agent's HTTP requests with [Web Bot Auth](https://datatracker.ietf.org/wg/webbotauth/about/), the IETF approach that ChatGPT agent uses, so websites can tell your bot apart from scrapers that copy its name.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ckgiri/trustbot-sign/main/docs/code.png" alt="createSigner and signer.fetch signing a request with Web Bot Auth, and npx @trustbot/sign check validating ChatGPT's key directory" width="820">
+</p>
 
 ```js
 import { createSigner } from "@trustbot/sign";
