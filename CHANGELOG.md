@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-02)
+
+- README: logo and screenshot.
+
 ## 1.0.0 (2026-12-02)
 
 First release.

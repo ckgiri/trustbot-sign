@@ -1,6 +1,6 @@
 {
   "name": "@trustbot/sign",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prove your bot or AI agent is really yours: sign its HTTP requests with Web Bot Auth (HTTP Message Signatures, RFC 9421, Ed25519) and serve its key directory. Signed fetch in one line. Zero dependencies.",
   "keywords": [
     "web-bot-auth",
